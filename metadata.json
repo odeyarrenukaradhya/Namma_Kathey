@@ -1,0 +1,8 @@
+{
+  "name": "Namma-Kathey",
+  "description": "An educational storybook Android application for children aged 6–14 that introduces them to regional heroes and historical figures from all 31 districts of Karnataka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

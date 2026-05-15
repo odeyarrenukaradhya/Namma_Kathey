@@ -1,0 +1,199 @@
+{
+  "districts": [
+    {
+      "district_id": "KA_BGM",
+      "district_name": { "en": "Belagavi", "kn": "ಬೆಳಗಾವಿ" },
+      "heroes": [
+        {
+          "hero_id": "KA_BGM_001",
+          "hero_name": { "en": "Sangolli Rayanna", "kn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ" },
+          "short_bio": { "en": "Sangolli Rayanna was a prominent warrior and military chief in the Kittur Kingdom who fought the British.", "kn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಕಿತ್ತೂರು ಸಾಮ್ರಾಜ್ಯದ ಪ್ರಮುಖ ಯೋಧ ಮತ್ತು ಸೇನಾ ಮುಖ್ಯಸ್ಥರಾಗಿದ್ದರು, ಅವರು ಬ್ರಿಟಿಷರ ವಿರುದ್ಧ ಹೋರಾಡಿದರು." },
+          "story_pages": [
+            { "page_number": 1, "text": { "en": "Sangolli Rayanna was born on 15 August 1798. He was a brave soldier.", "kn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ 15 ಆಗಸ್ಟ್ 1798 ರಂದು ಜನಿಸಿದರು. ಅವರು ಧೈರ್ಯಶಾಲಿ ಸೈನಿಕರಾಗಿದ್ದರು." }, "image_res": "sangolli_p1" },
+            { "page_number": 2, "text": { "en": "He fought alongside Kittur Rani Chennamma to defend their kingdom against the British.", "kn": "ಅವರು ಕಿತ್ತೂರು ರಾಣಿ ಚೆನ್ನಮ್ಮ ಅವರೊಂದಿಗೆ ಬ್ರಿಟಿಷರ ವಿರುದ್ಧ ತಮ್ಮ ಸಾಮ್ರಾಜ್ಯವನ್ನು ರಕ್ಷಿಸಲು ಹೋರಾಡಿದರು." }, "image_res": "sangolli_p2" }
+          ],
+          "quiz_questions": [
+            {
+              "question": { "en": "Who did Sangolli Rayanna fight for?", "kn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಯಾರಿಗಾಗಿ ಹೋರಾಡಿದರು?" },
+              "options": { "en": ["Kittur Rani Chennamma", "Tipu Sultan", "Kempegowda", "Shivaji"], "kn": ["ಕಿತ್ತೂರು ರಾಣಿ ಚೆನ್ನಮ್ಮ", "ಟಿಪ್ಪು ಸುಲ್ತಾನ್", "ಕೆಂಪೇಗೌಡ", "ಶಿವಾಜಿ"] },
+              "correct_index": 0
+            },
+            {
+              "question": { "en": "Which kingdom did he belong to?", "kn": "ಅವರು ಯಾವ ಸಾಮ್ರಾಜ್ಯಕ್ಕೆ ಸೇರಿದವರು?" },
+              "options": { "en": ["Mysore", "Kittur", "Vijayanagara", "Kadamba"], "kn": ["ಮೈಸೂರು", "ಕಿತ್ತೂರು", "ವಿಜಯನಗರ", "ಕದಂಬ"] },
+              "correct_index": 1
+            },
+            {
+              "question": { "en": "What is Sangolli Rayanna known as?", "kn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಏನಾಗಿ ಹೆಸರುವಾಸಿಯಾಗಿದ್ದಾರೆ?" },
+              "options": { "en": ["Poet", "Warrior", "King", "Priest"], "kn": ["ಕವಿ", "ಯೋಧ", "ರಾಜ", "ಪೂಜಾರಿ"] },
+              "correct_index": 1
+            }
+          ],
+          "memorial": {
+            "name": { "en": "Sangolli Rayanna Memorial", "kn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಸ್ಮಾರಕ" },
+            "latitude": 15.8497,
+            "longitude": 74.4977
+          },
+          "badge_id": "BADGE_BGM_001",
+          "badge_name": { "en": "Warrior of Belagavi", "kn": "ಬೆಳಗಾವಿಯ ವೀರ" }
+        }
+      ]
+    },
+    {
+      "district_id": "KA_DWD",
+      "district_name": { "en": "Dharwad", "kn": "ಧಾರವಾಡ" },
+      "heroes": [
+        {
+          "hero_id": "KA_DWD_001",
+          "hero_name": { "en": "Karnad Sadashiva Rao", "kn": "ಕಾರ್ನಾಡ್ ಸದಾಶಿವ ರಾವ್" },
+          "short_bio": { "en": "Karnad Sadashiva Rao was an Indian freedom fighter from Karnataka.", "kn": "ಕಾರ್ನಾಡ್ ಸದಾಶಿವ ರಾವ್ ಕರ್ನಾಟಕದ ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರ." },
+          "story_pages": [
+            { "page_number": 1, "text": { "en": "He dedicated his wealth and life to the Indian independence movement.", "kn": "ಅವರು ತಮ್ಮ ಸಂಪತ್ತು ಮತ್ತು ಜೀವನವನ್ನು ಭಾರತೀಯ ಸ್ವಾತಂತ್ರ್ಯ ಚಳುವಳಿಗೆ ಮುಡಿಪಾಗಿಟ್ಟರು." }, "image_res": "karnad_p1" },
+            { "page_number": 2, "text": { "en": "He worked tirelessly for the upliftment of the poor.", "kn": "ಅವರು ಬಡವರ ಉದ್ಧಾರಕ್ಕಾಗಿ ಅವಿರತವಾಗಿ ಶ್ರಮಿಸಿದರು." }, "image_res": "karnad_p2" }
+          ],
+          "quiz_questions": [
+            {
+              "question": { "en": "What did Karnad Sadashiva Rao fight for?", "kn": "ಕಾರ್ನಾಡ್ ಸದಾಶಿವ ರಾವ್ ಯಾರಿಗಾಗಿ ಹೋರಾಡಿದರು?" },
+              "options": { "en": ["Freedom", "Money", "Land", "Power"], "kn": ["ಸ್ವಾತಂತ್ರ್ಯ", "ಹಣ", "ಭೂಮಿ", "ಅಧಿಕಾರ"] },
+              "correct_index": 0
+            },
+            {
+              "question": { "en": "Which district is he associated with in this app's data?", "kn": "ಈ ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲಿ ಅವರು ಯಾವ ಜಿಲ್ಲೆಯೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿದ್ದಾರೆ?" },
+              "options": { "en": ["Mysore", "Dharwad", "Udupi", "Belagavi"], "kn": ["ಮೈಸೂರು", "ಧಾರವಾಡ", "ಉಡುಪಿ", "ಬೆಳಗಾವಿ"] },
+              "correct_index": 1
+            },
+            {
+              "question": { "en": "What did he sacrifice for the nation?", "kn": "ಅವರು ರಾಷ್ಟ್ರಕ್ಕಾಗಿ ಏನನ್ನು ತ್ಯಾಗ ಮಾಡಿದರು?" },
+              "options": { "en": ["His wealth", "His books", "His army", "His crops"], "kn": ["ಅವರ ಸಂಪತ್ತು", "ಅವರ ಪುಸ್ತಕಗಳು", "ಅವರ ಸೈನ್ಯ", "ಅವರ ಬೆಳೆಗಳು"] },
+              "correct_index": 0
+            }
+          ],
+          "memorial": {
+            "name": { "en": "Sadashiva Rao Memorial", "kn": "ಸದಾಶಿವ ರಾವ್ ಸ್ಮಾರಕ" },
+            "latitude": 15.4589,
+            "longitude": 75.0078
+          },
+          "badge_id": "BADGE_DWD_001",
+          "badge_name": { "en": "Legacy of Dharwad", "kn": "ಧಾರವಾಡದ ಪರಂಪರೆ" }
+        }
+      ]
+    },
+    {
+      "district_id": "KA_MYS",
+      "district_name": { "en": "Mysuru", "kn": "ಮೈಸೂರು" },
+      "heroes": [
+        {
+          "hero_id": "KA_MYS_001",
+          "hero_name": { "en": "Tipu Sultan", "kn": "ಟಿಪ್ಪು ಸುಲ್ತಾನ್" },
+          "short_bio": { "en": "Tipu Sultan, the Tiger of Mysore, was a ruler who strongly resisted British expansion.", "kn": "ಮೈಸೂರಿನ ಹುಲಿ ಟಿಪ್ಪು ಸುಲ್ತಾನ್ ಬ್ರಿಟಿಷ್ ವಿಸ್ತರಣೆಯನ್ನು ಬಲವಾಗಿ ವಿರೋಧಿಸಿದ ಆಡಳಿತಗಾರ." },
+          "story_pages": [
+            { "page_number": 1, "text": { "en": "Known as the Tiger of Mysore, he pioneered the use of rocket artillery in warfare.", "kn": "ಮೈಸೂರಿನ ಹುಲಿ ಎಂದು ಕರೆಯಲ್ಪಡುವ ಅವರು ಯುದ್ಧದಲ್ಲಿ ರಾಕೆಟ್ ಫಿರಂಗಿಗಳ ಬಳಕೆಗೆ ಪ್ರವರ್ತಕರಾಗಿದ್ದರು." }, "image_res": "tipu_p1" },
+            { "page_number": 2, "text": { "en": "He fought four major wars against the British forces to protect his kingdom.", "kn": "ತಮ್ಮ ರಾಜ್ಯವನ್ನು ರಕ್ಷಿಸಲು ಅವರು ಬ್ರಿಟಿಷ್ ಪಡೆಗಳ ವಿರುದ್ಧ ನಾಲ್ಕು ಪ್ರಮುಖ ಯುದ್ಧಗಳನ್ನು ಮಾಡಿದರು." }, "image_res": "tipu_p2" }
+          ],
+          "quiz_questions": [
+            {
+              "question": { "en": "What is Tipu Sultan known as?", "kn": "ಟಿಪ್ಪು ಸುಲ್ತಾನನನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?" },
+              "options": { "en": ["Lion of Mysore", "Tiger of Mysore", "Eagle of Mysore", "Elephant of Mysore"], "kn": ["ಮೈಸೂರಿನ ಸಿಂಹ", "ಮೈಸೂರಿನ ಹುಲಿ", "ಮೈಸೂರಿನ ಹದ್ದು", "ಮೈಸೂರಿನ ಆನೆ"] },
+              "correct_index": 1
+            },
+            {
+              "question": { "en": "What new technology did he use in war?", "kn": "ಅವರು ಯುದ್ಧದಲ್ಲಿ ಯಾವ ಹೊಸ ತಂತ್ರಜ್ಞಾನವನ್ನು ಬಳಸಿದರು?" },
+              "options": { "en": ["Rifles", "Tanks", "Rocket Artillery", "Airplanes"], "kn": ["ರೈಫಲ್ಸ್", "ಟ್ಯಾಂಕ್ಗಳು", "ರಾಕೆಟ್ ಫಿರಂಗಿ", "ವಿಮಾನಗಳು"] },
+              "correct_index": 2
+            },
+            {
+              "question": { "en": "Which city was his capital?", "kn": "ಅವರ ರಾಜಧಾನಿ რომელი ನಗರವಾಗಿತ್ತು?" },
+              "options": { "en": ["Bangalore", "Srirangapatna", "Mysore", "Mangalore"], "kn": ["ಬೆಂಗಳೂರು", "ಶ್ರೀರಂಗಪಟ್ಟಣ", "ಮೈಸೂರು", "ಮಂಗಳೂರು"] },
+              "correct_index": 1
+            }
+          ],
+          "memorial": {
+            "name": { "en": "Tipu Sultan's Summer Palace", "kn": "ಟಿಪ್ಪು ಸುಲ್ತಾನರ ಬೇಸಿಗೆ ಅರಮನೆ" },
+            "latitude": 12.4227,
+            "longitude": 76.6826
+          },
+          "badge_id": "BADGE_MYS_001",
+          "badge_name": { "en": "Tiger of Mysuru", "kn": "ಮೈಸೂರಿನ ಹುಲಿ" }
+        }
+      ]
+    },
+    {
+      "district_id": "KA_UDI",
+      "district_name": { "en": "Udupi", "kn": "ಉಡುಪಿ" },
+      "heroes": [
+        {
+          "hero_id": "KA_UDI_001",
+          "hero_name": { "en": "Kanakadasa", "kn": "ಕನಕದಾಸರು" },
+          "short_bio": { "en": "A prominent Haridasa saint and poet, known for his devotion and social reforms.", "kn": "ಪ್ರಮುಖ ಹರಿದಾಸ ಸಂತ ಮತ್ತು ಕವಿ, ಅವರ ಭಕ್ತಿ ಮತ್ತು ಸಾಮಾಜಿಕ ಸುಧಾರಣೆಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾಗಿದ್ದಾರೆ." },
+          "story_pages": [
+            { "page_number": 1, "text": { "en": "Kanakadasa composed many beautiful Keertanas in Kannada, praising Lord Krishna.", "kn": "ಕನಕದಾಸರು ಭಗವಾನ್ ಕೃಷ್ಣನನ್ನು ಸ್ತುತಿಸುತ್ತಾ ಕನ್ನಡದಲ್ಲಿ ಅನೇಕ ಸುಂದರ ಕೀರ್ತನೆಗಳನ್ನು ರಚಿಸಿದ್ದಾರೆ." }, "image_res": "kanaka_p1" },
+            { "page_number": 2, "text": { "en": "The famous Kanakana Kindi in Udupi temple exists because the idol turned to give him darshan.", "kn": "ಉಡುಪಿ ದೇವಸ್ಥಾನದಲ್ಲಿರುವ ಪ್ರಸಿದ್ಧ ಕನಕನ ಕಿಂಡಿ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ ಏಕೆಂದರೆ ವಿಗ್ರಹವು ಅವರಿಗೆ ದರ್ಶನ ನೀಡಲು ತಿರುಗಿತು." }, "image_res": "kanaka_p2" }
+          ],
+          "quiz_questions": [
+            {
+              "question": { "en": "What did Kanakadasa compose?", "kn": "ಕನಕದಾಸರು ಏನನ್ನು ರಚಿಸಿದರು?" },
+              "options": { "en": ["Vachanas", "Keertanas", "Dasa Sahitya", "Both B & C"], "kn": ["ವಚನಗಳು", "ಕೀರ್ತನೆಗಳು", "ದಾಸ ಸಾಹಿತ್ಯ", "ಬಿ ಮತ್ತು ಸಿ ಎರಡೂ"] },
+              "correct_index": 3
+            },
+            {
+              "question": { "en": "What is the small window in Udupi temple associated with him called?", "kn": "ಉಡುಪಿ ದೇವಸ್ಥಾನದಲ್ಲಿ ಅವರೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿರುವ ಸಣ್ಣ ಕಿಟಕಿಯನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?" },
+              "options": { "en": ["Kanakana Kindi", "Krishna Kindi", "Udupi Kindi", "Dasa Kindi"], "kn": ["ಕನಕನ ಕಿಂಡಿ", "ಕೃಷ್ಣ ಕಿಂಡಿ", "ಉಡುಪಿ ಕಿಂಡಿ", "ದಾಸ ಕಿಂಡಿ"] },
+              "correct_index": 0
+            },
+            {
+              "question": { "en": "Who did he praise in his Keertanas?", "kn": "ಅವರು ತಮ್ಮ ಕೀರ್ತನೆಗಳಲ್ಲಿ ಯಾರನ್ನು ಸ್ತುತಿಸಿದ್ದಾರೆ?" },
+              "options": { "en": ["Shiva", "Krishna", "Brahma", "Ganesha"], "kn": ["ಶಿವ", "ಕೃಷ್ಣ", "ಬ್ರಹ್ಮ", "ಗಣೇಶ"] },
+              "correct_index": 1
+            }
+          ],
+          "memorial": {
+            "name": { "en": "Kanakana Kindi", "kn": "ಕನಕನ ಕಿಂಡಿ" },
+            "latitude": 13.3414,
+            "longitude": 74.7495
+          },
+          "badge_id": "BADGE_UDI_001",
+          "badge_name": { "en": "Saint of Udupi", "kn": "ಉಡುಪಿಯ ಸಂತ" }
+        }
+      ]
+    },
+    {
+      "district_id": "KA_SMG",
+      "district_name": { "en": "Shivamogga", "kn": "ಶಿವಮೊಗ್ಗ" },
+      "heroes": [
+        {
+          "hero_id": "KA_SMG_001",
+          "hero_name": { "en": "Kuvempu", "kn": "ಕುವೆಂಪು" },
+          "short_bio": { "en": "The first Kannada writer to receive the Jnanpith Award for his epic work.", "kn": "ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿಯನ್ನು ಪಡೆದ ಮೊದಲ ಕನ್ನಡ ಲೇಖಕ." },
+          "story_pages": [
+            { "page_number": 1, "text": { "en": "Kuppali Venkatappa Puttappa, widely known as Kuvempu, was a great poet and playwright.", "kn": "ಕುಪ್ಪಳಿ ವೆಂಕಟಪ್ಪ ಪುಟ್ಟಪ್ಪ, ಕುವೆಂಪು ಎಂದು ವ್ಯಾಪಕವಾಗಿ ಕರೆಯಲ್ಪಡುವ ಮಹಾನ ಕವಿ ಮತ್ತು ನಾಟಕಕಾರ." }, "image_res": "kuvempu_p1" },
+            { "page_number": 2, "text": { "en": "He penned the Karnataka state anthem, 'Jaya Bharata Jananiya Tanujate'.", "kn": "ಅವರು ಕರ್ನಾಟಕ ರಾಜ್ಯ ಗೀತೆ 'ಜಯ ಭಾರತ ಜನನಿಯ ತನುಜಾತೆ' ಯನ್ನು ಬರೆದಿದ್ದಾರೆ." }, "image_res": "kuvempu_p2" }
+          ],
+          "quiz_questions": [
+            {
+              "question": { "en": "What is Kuvempu's real full name?", "kn": "ಕುವೆಂಪು ಅವರ ನಿಜವಾದ ಪೂರ್ಣ ಹೆಸರು ಏನು?" },
+              "options": { "en": ["Kuppali Venkatappa Puttappa", "Krishna Venkat Rao", "Kumar V. P.", "None of the above"], "kn": ["ಕುಪ್ಪಳಿ ವೆಂಕಟಪ್ಪ ಪುಟ್ಟಪ್ಪ", "ಕೃಷ್ಣ ವೆಂಕಟ್ ರಾವ್", "ಕುಮಾರ್ ವಿ. ಪಿ.", "ಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ"] },
+              "correct_index": 0
+            },
+            {
+              "question": { "en": "Which prestigious award was he the first Kannada writer to win?", "kn": "ಅವರು ಯಾವ ಪ್ರತಿಷ್ಠಿತ ಪ್ರಶಸ್ತಿಯನ್ನು ಗೆದ್ದ ಮೊದಲ ಕನ್ನಡ ಲೇಖಕ?" },
+              "options": { "en": ["Nobel Prize", "Jnanpith Award", "Booker Prize", "Sahitya Akademi"], "kn": ["ನೊಬೆಲ್ ಪ್ರಶಸ್ತಿ", "ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ", "ಬೂಕರ್ ಪ್ರಶಸ್ತಿ", "ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ"] },
+              "correct_index": 1
+            },
+            {
+              "question": { "en": "He wrote the Karnataka state anthem. What is its name?", "kn": "ಅವರು ಕರ್ನಾಟಕ ರಾಜ್ಯ ಗೀತೆಯನ್ನು ಬರೆದಿದ್ದಾರೆ. ಅದರ ಹೆಸರೇನು?" },
+              "options": { "en": ["Vande Mataram", "Jaya Bharata Jananiya Tanujate", "Jana Gana Mana", "Karnataka Nada"], "kn": ["ವಂದೇ ಮಾತರಂ", "ಜಯ ಭಾರತ ಜನನಿಯ ತನುಜಾತೆ", "ಜನ ಗಣ ಮನ", "ಕರ್ನಾಟಕ ನಾಡ"] },
+              "correct_index": 1
+            }
+          ],
+          "memorial": {
+            "name": { "en": "Kavishaila", "kn": "ಕವಿಶೈಲ" },
+            "latitude": 13.5936,
+            "longitude": 75.3142
+          },
+          "badge_id": "BADGE_SMG_001",
+          "badge_name": { "en": "Poet of Malnad", "kn": "ಮಲೆನಾಡಿನ ಕವಿ" }
+        }
+      ]
+    }
+  ]
+}
